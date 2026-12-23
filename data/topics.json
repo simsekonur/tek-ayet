@@ -1,0 +1,648 @@
+[
+  {
+    "id": "rahmanin_kullari",
+    "label": "Rahmân'ın has / sadık kulları",
+    "phrases": [
+      "rahmanin sadik kullari",
+      "rahmanin has kullari",
+      "rahmanin kullari",
+      "allahin sadik kullari",
+      "allahin has kullari",
+      "sadik kullar",
+      "has kullar",
+      "vakarla yuruyen",
+      "mutevazi yuruyen",
+      "cahiller laf attigi",
+      "selam deyip gecen"
+    ],
+    "keywords": ["rahman", "sadık", "has", "kul", "vakar", "mütevazı", "alçakgönüllü", "cahil", "bilgisiz", "selam"],
+    "verses": [
+      { "id": "25|63", "priority": 10 },
+      { "id": "25|64", "priority": 4 },
+      { "id": "25|67", "priority": 3 },
+      { "id": "25|72", "priority": 3 }
+    ]
+  },
+  {
+    "id": "haksizlik_zulum",
+    "label": "Haksızlık, zulüm ve ilahi adalet",
+    "phrases": [
+      "haksizliga ugradim",
+      "haksizlik yapildi",
+      "zulme ugradim",
+      "zulüm gördüm",
+      "mazlum",
+      "hakkimi alamadim",
+      "haksizliga ugramak",
+      "iftiraya ugradim",
+      "adalet yerini bulacak mi"
+    ],
+    "keywords": ["haksızlık", "haksız", "zulüm", "zalim", "mazlum", "mağdur", "adalet", "adil", "hak", "iftira", "ezil", "haksızlığa", "zulme"],
+    "verses": [
+      { "id": "21|47", "priority": 10 },
+      { "id": "14|42", "priority": 9 },
+      { "id": "4|148", "priority": 6 },
+      { "id": "42|41", "priority": 6 },
+      { "id": "42|40", "priority": 5 },
+      { "id": "10|44", "priority": 5 },
+      { "id": "41|46", "priority": 5 },
+      { "id": "16|90", "priority": 4 },
+      { "id": "4|135", "priority": 4 },
+      { "id": "5|8", "priority": 4 }
+    ]
+  },
+  {
+    "id": "teselli_ruhu_aydinlat",
+    "label": "Teselli, ruhu aydınlatma ve ferahlık",
+    "phrases": [
+      "ruhumu aydinlat",
+      "ruhumu aydinlatacak",
+      "icimi ferahlat",
+      "icim daraliyor",
+      "kalbim daraliyor",
+      "moralim bozuk",
+      "cok uzgunum",
+      "cok kotu hissediyorum",
+      "teselli ver",
+      "teselli ayeti",
+      "huzur bulmak",
+      "kalp huzuru",
+      "gonul ferahligi",
+      "icim sikiliyor",
+      "bunaliyorum",
+      "caresiz hissediyorum"
+    ],
+    "keywords": ["teselli", "ferahlık", "ferahlat", "aydınlat", "huzur", "sıkıntı", "darlık", "daral", "bunaldım", "üzgün", "üzüntü", "hüzün", "keder", "moral", "çaresiz", "ruh"],
+    "verses": [
+      { "id": "94|5", "priority": 9 },
+      { "id": "94|6", "priority": 8 },
+      { "id": "13|28", "priority": 9 },
+      { "id": "93|3", "priority": 8 },
+      { "id": "3|139", "priority": 7 },
+      { "id": "2|286", "priority": 7 },
+      { "id": "9|40", "priority": 6 },
+      { "id": "6|122", "priority": 6 }
+    ]
+  },
+  {
+    "id": "sabir_imtihan",
+    "label": "Sabır, zorluk ve imtihan",
+    "phrases": [
+      "sabretmek",
+      "zorluklarla bas etmek",
+      "sinavdayim",
+      "imtihan",
+      "dayanamiyorum",
+      "gucum kalmadi",
+      "her zorluktan sonra kolaylik",
+      "sabir ayeti"
+    ],
+    "keywords": ["sabır", "sabret", "sabreden", "zorluk", "güçlük", "kolaylık", "sınav", "imtihan", "deneriz", "dayan", "tahammül", "musibet", "felaket"],
+    "verses": [
+      { "id": "2|153", "priority": 10 },
+      { "id": "2|155", "priority": 9 },
+      { "id": "94|5", "priority": 8 },
+      { "id": "94|6", "priority": 7 },
+      { "id": "39|10", "priority": 6 },
+      { "id": "2|286", "priority": 6 },
+      { "id": "42|43", "priority": 5 },
+      { "id": "103|3", "priority": 5 }
+    ]
+  },
+  {
+    "id": "umut_bagislanma_tevbe",
+    "label": "Umut, tövbe, pişmanlık ve bağışlanma",
+    "phrases": [
+      "umudumu kaybettim",
+      "umutsuzluga dustum",
+      "gunah isledim",
+      "pismanim",
+      "allah beni affeder mi",
+      "bagislanmak istiyorum",
+      "tovbe etmek",
+      "tevbe etmek",
+      "umit kesmeyin"
+    ],
+    "keywords": ["umut", "ümit", "umutsuz", "tövbe", "tevbe", "pişman", "pişmanlık", "günah", "affet", "bağışla", "bağışlanma", "mağfiret", "merhamet", "rahmet", "hata", "suç"],
+    "verses": [
+      { "id": "39|53", "priority": 10 },
+      { "id": "12|87", "priority": 8 },
+      { "id": "4|110", "priority": 8 },
+      { "id": "25|70", "priority": 7 },
+      { "id": "66|8", "priority": 7 },
+      { "id": "3|135", "priority": 6 },
+      { "id": "11|114", "priority": 5 }
+    ]
+  },
+  {
+    "id": "korku_kaygi_tevekkul",
+    "label": "Korku, kaygı, yalnızlık ve tevekkül",
+    "phrases": [
+      "korkuyorum",
+      "cok korkuyorum",
+      "gelecekten korkuyorum",
+      "kaygiliyim",
+      "endiseleniyorum",
+      "yalniz hissediyorum",
+      "kendimi yalniz hissediyorum",
+      "kimsem yok",
+      "allaha guvenmek",
+      "tevekkul",
+      "icimde korku var"
+    ],
+    "keywords": ["korku", "kork", "kaygı", "endişe", "panik", "stres", "yalnız", "yalnızlık", "terk", "tevekkül", "güven", "sığın", "yakın"],
+    "verses": [
+      { "id": "9|40", "priority": 9 },
+      { "id": "93|3", "priority": 9 },
+      { "id": "3|173", "priority": 8 },
+      { "id": "65|2", "priority": 8 },
+      { "id": "50|16", "priority": 8 },
+      { "id": "2|186", "priority": 7 },
+      { "id": "13|28", "priority": 7 },
+      { "id": "3|159", "priority": 6 }
+    ]
+  },
+  {
+    "id": "sukur_nimet",
+    "label": "Şükür ve nimetler",
+    "phrases": [
+      "sukur etmek",
+      "sukretmek",
+      "nimetlere sukur",
+      "sukur ayeti",
+      "nankorluk"
+    ],
+    "keywords": ["şükür", "şükret", "nimet", "bereket", "nankör", "nankörlük", "hamd", "teşekkür", "minnet"],
+    "verses": [
+      { "id": "14|7", "priority": 10 },
+      { "id": "16|18", "priority": 9 },
+      { "id": "2|152", "priority": 8 },
+      { "id": "93|8", "priority": 5 },
+      { "id": "93|5", "priority": 4 }
+    ]
+  },
+  {
+    "id": "ofke_affetmek",
+    "label": "Öfke kontrolü, affetmek ve hoşgörü",
+    "phrases": [
+      "ofkemi yenemiyorum",
+      "cok sinirliyim",
+      "cok kizginim",
+      "birini affetmek",
+      "kotuluge iyilik",
+      "intikam",
+      "kin tutmak"
+    ],
+    "keywords": ["öfke", "öfkeli", "sinir", "sinirli", "kızgın", "kızmak", "affet", "affetmek", "hoşgörü", "bağışla", "müsamaha", "kin", "intikam", "düşmanlık"],
+    "verses": [
+      { "id": "3|134", "priority": 10 },
+      { "id": "41|34", "priority": 10 },
+      { "id": "7|199", "priority": 8 },
+      { "id": "42|40", "priority": 7 },
+      { "id": "42|43", "priority": 7 },
+      { "id": "24|22", "priority": 6 },
+      { "id": "64|14", "priority": 5 }
+    ]
+  },
+  {
+    "id": "dua_yakinlik",
+    "label": "Dua ve Allah'ın yakınlığı",
+    "phrases": [
+      "dua etmek",
+      "duam kabul olur mu",
+      "allah beni duyuyor mu",
+      "allah bana yakin mi",
+      "dua ayeti"
+    ],
+    "keywords": ["dua", "icabet", "yakın", "yalvar", "yakar", "iste", "dile", "duam"],
+    "verses": [
+      { "id": "2|186", "priority": 10 },
+      { "id": "40|60", "priority": 9 },
+      { "id": "50|16", "priority": 8 },
+      { "id": "94|8", "priority": 5 }
+    ]
+  },
+  {
+    "id": "anne_baba",
+    "label": "Anne ve babaya iyilik",
+    "phrases": [
+      "anne baba hakki",
+      "anne babaya iyilik",
+      "ana baba",
+      "annem babam",
+      "ebeveyn"
+    ],
+    "keywords": ["anne", "baba", "ana", "ebeveyn", "valide", "peder", "ihtiyar", "yaşlı", "öf"],
+    "verses": [
+      { "id": "17|23", "priority": 10 },
+      { "id": "31|14", "priority": 9 },
+      { "id": "46|15", "priority": 8 },
+      { "id": "4|36", "priority": 5 }
+    ]
+  },
+  {
+    "id": "es_evlilik_sevgi",
+    "label": "Eş, evlilik, aile ve sevgi",
+    "phrases": [
+      "evlilik",
+      "es secimi",
+      "karim",
+      "kocam",
+      "aile huzuru",
+      "sevgi ve merhamet",
+      "muhabbet"
+    ],
+    "keywords": ["eş", "evlilik", "evlen", "nikah", "karı", "koca", "muhabbet", "sevgi", "sevgili", "aile", "yuva", "çocuk"],
+    "verses": [
+      { "id": "30|21", "priority": 10 },
+      { "id": "25|74", "priority": 9 },
+      { "id": "19|96", "priority": 8 },
+      { "id": "64|14", "priority": 5 },
+      { "id": "18|46", "priority": 4 }
+    ]
+  },
+  {
+    "id": "rizik_emek_calisma",
+    "label": "Rızık, çalışma, emek ve başarı",
+    "phrases": [
+      "is bulamiyorum",
+      "gecim sikintisi",
+      "para sikintisi",
+      "rizik kaygisi",
+      "basarili olmak",
+      "cok calismak",
+      "emek vermek"
+    ],
+    "keywords": ["rızık", "rizik", "geçim", "para", "maaş", "fakir", "yoksul", "zengin", "çalış", "emek", "gayret", "çaba", "başarı", "bereket"],
+    "verses": [
+      { "id": "53|39", "priority": 10 },
+      { "id": "11|6", "priority": 9 },
+      { "id": "65|2", "priority": 9 },
+      { "id": "29|62", "priority": 7 },
+      { "id": "94|7", "priority": 6 },
+      { "id": "13|11", "priority": 6 },
+      { "id": "93|8", "priority": 5 }
+    ]
+  },
+  {
+    "id": "infak_yardim_sadaka",
+    "label": "Yardımlaşma, sadaka, infak ve cömertlik",
+    "phrases": [
+      "yardim etmek",
+      "sadaka vermek",
+      "zekat",
+      "yetim",
+      "ihtiyac sahibi",
+      "comertlik",
+      "paylasmak"
+    ],
+    "keywords": ["yardım", "sadaka", "infak", "zekat", "yetim", "öksüz", "düşkün", "yoksul", "fakir", "cömert", "israf", "savur", "paylaş", "bağış"],
+    "verses": [
+      { "id": "2|261", "priority": 10 },
+      { "id": "17|26", "priority": 8 },
+      { "id": "93|6", "priority": 7 },
+      { "id": "4|36", "priority": 7 },
+      { "id": "5|2", "priority": 6 },
+      { "id": "16|90", "priority": 5 }
+    ]
+  },
+  {
+    "id": "kibir_tevazu",
+    "label": "Kibir, ego, böbürlenme ve tevazu",
+    "phrases": [
+      "kibirli olmak",
+      "ego",
+      "boburlenmek",
+      "kendini begenmek",
+      "alcakgonulluluk",
+      "tevazu",
+      "kucumsemek"
+    ],
+    "keywords": ["kibir", "kibirli", "böbür", "ego", "gurur", "küçümse", "övün", "tevazu", "mütevazı", "alçakgönüllü", "vakar"],
+    "verses": [
+      { "id": "31|18", "priority": 10 },
+      { "id": "17|37", "priority": 9 },
+      { "id": "25|63", "priority": 8 }
+    ]
+  },
+  {
+    "id": "giybet_yalan_durustluk",
+    "label": "Gıybet, dedikodu, zan, dürüstlük ve emanet",
+    "phrases": [
+      "giybet etmek",
+      "dedikodu",
+      "arkamdan konusuyorlar",
+      "yalan soylemek",
+      "durust olmak",
+      "sozunde durmak",
+      "emanete ihanet",
+      "suizan"
+    ],
+    "keywords": ["gıybet", "dedikodu", "çekiştir", "zan", "suizan", "iftira", "yalan", "dürüst", "doğru", "doğruluk", "emanet", "söz", "ahit", "ahd", "ihanet", "güvenilir"],
+    "verses": [
+      { "id": "49|12", "priority": 10 },
+      { "id": "33|70", "priority": 9 },
+      { "id": "9|119", "priority": 9 },
+      { "id": "4|58", "priority": 9 },
+      { "id": "17|34", "priority": 7 }
+    ]
+  },
+  {
+    "id": "haset_kiskanclik",
+    "label": "Haset ve kıskançlık",
+    "phrases": [
+      "kiskanclik",
+      "haset",
+      "nazar",
+      "goz degmesi",
+      "cekmekemezlik"
+    ],
+    "keywords": ["haset", "hased", "kıskan", "kıskançlık", "nazar", "çekememe", "şer", "büyü"],
+    "verses": [
+      { "id": "113|5", "priority": 10 }
+    ]
+  },
+  {
+    "id": "ilim_akil_tefekkur",
+    "label": "İlim, okumak, akıl, hikmet ve tefekkür",
+    "phrases": [
+      "ilim ogrenmek",
+      "kitap okumak",
+      "akil kullanmak",
+      "bilgi",
+      "hikmet",
+      "tefekkur",
+      "dusunmek",
+      "egitim"
+    ],
+    "keywords": ["ilim", "bilim", "bilgi", "oku", "okumak", "kitap", "öğren", "bilgin", "akıl", "düşün", "tefekkür", "hikmet", "ibret"],
+    "verses": [
+      { "id": "96|1", "priority": 10 },
+      { "id": "20|114", "priority": 9 },
+      { "id": "39|9", "priority": 9 },
+      { "id": "2|269", "priority": 8 },
+      { "id": "3|190", "priority": 7 }
+    ]
+  },
+  {
+    "id": "kardeslik_baris_birlik",
+    "label": "Kardeşlik, barış, birlik ve insan eşitliği",
+    "phrases": [
+      "muminler kardestir",
+      "dargın",
+      "küs",
+      "barismak",
+      "birlik beraberlik",
+      "irkcilik",
+      "insanlar esittir",
+      "dostluk"
+    ],
+    "keywords": ["kardeş", "kardeşlik", "barış", "dargın", "küs", "uzlaş", "birlik", "beraberlik", "ayrıl", "ırk", "kabile", "eşit", "dost", "arkadaş"],
+    "verses": [
+      { "id": "49|10", "priority": 10 },
+      { "id": "49|13", "priority": 9 },
+      { "id": "3|103", "priority": 9 },
+      { "id": "8|61", "priority": 8 },
+      { "id": "60|8", "priority": 8 },
+      { "id": "5|2", "priority": 5 }
+    ]
+  },
+  {
+    "id": "olum_ahiret_hesap",
+    "label": "Ölüm, ahiret, hesap ve dünya hayatı",
+    "phrases": [
+      "olum nedir",
+      "olumu dusunuyorum",
+      "dunya hayati",
+      "ahiret",
+      "kiyamet gunu",
+      "hesap gunu",
+      "zerre kadar iyilik",
+      "yakınımı kaybettim",
+      "vefat",
+      "cenaze"
+    ],
+    "keywords": ["ölüm", "ölmek", "vefat", "kaybet", "cenaze", "mezar", "ahiret", "kıyamet", "hesap", "terazi", "zerre", "cennet", "cehennem", "ebedi", "fani", "geçici"],
+    "verses": [
+      { "id": "3|185", "priority": 10 },
+      { "id": "21|35", "priority": 9 },
+      { "id": "99|7", "priority": 8 },
+      { "id": "99|8", "priority": 7 },
+      { "id": "57|20", "priority": 8 },
+      { "id": "67|2", "priority": 8 }
+    ]
+  },
+  {
+    "id": "namaz_oruc_ibadet",
+    "label": "Namaz, oruç, zikir ve ibadet",
+    "phrases": [
+      "namaz kilmak",
+      "oruc tutmak",
+      "kurban",
+      "allahı anmak",
+      "zikir",
+      "ibadet",
+      "neden namaz"
+    ],
+    "keywords": ["namaz", "secde", "oruç", "ramazan", "kurban", "hac", "zikir", "ibadet", "kulluk", "huşu", "gösteriş"],
+    "verses": [
+      { "id": "29|45", "priority": 10 },
+      { "id": "2|183", "priority": 10 },
+      { "id": "22|37", "priority": 9 },
+      { "id": "2|45", "priority": 7 },
+      { "id": "13|28", "priority": 7 },
+      { "id": "51|56", "priority": 6 }
+    ]
+  },
+  {
+    "id": "nur_aydinlik_hidayet",
+    "label": "Nur, aydınlık, karanlıktan çıkış ve hidayet",
+    "phrases": [
+      "dogru yolu bulmak",
+      "karanliktan aydinliga",
+      "hidayet",
+      "nur suresi",
+      "ayetel kursi",
+      "kalbimi aydinlat",
+      "yolumu kaybettim"
+    ],
+    "keywords": ["nur", "ışık", "aydınlık", "aydınlat", "karanlık", "hidayet", "rehber", "doğru", "yol", "sapma"],
+    "verses": [
+      { "id": "24|35", "priority": 10 },
+      { "id": "2|257", "priority": 9 },
+      { "id": "6|122", "priority": 8 },
+      { "id": "1|6", "priority": 7 },
+      { "id": "93|7", "priority": 6 }
+    ]
+  },
+  {
+    "id": "sifa_saglik_hastalik",
+    "label": "Şifa, sağlık ve hastalık",
+    "phrases": [
+      "hastayim",
+      "sifa ariyorum",
+      "sifa ayeti",
+      "saglik",
+      "dert",
+      "iyilesmek"
+    ],
+    "keywords": ["şifa", "hasta", "hastalık", "sağlık", "iyileş", "dert", "deva", "ilaç", "kalp"],
+    "verses": [
+      { "id": "17|82", "priority": 10 },
+      { "id": "10|57", "priority": 9 }
+    ]
+  },
+  {
+    "id": "inanc_ozgurlugu_hosgoru",
+    "label": "İnanç özgürlüğü ve dinde zorlama olmaması",
+    "phrases": [
+      "dinde zorlama yoktur",
+      "inanc ozgurlugu",
+      "baski",
+      "zorla inandirmak",
+      "farkli dinler"
+    ],
+    "keywords": ["zorlama", "özgürlük", "özgür", "inanç", "baskı", "dayatma", "din"],
+    "verses": [
+      { "id": "2|256", "priority": 10 },
+      { "id": "109|6", "priority": 9 },
+      { "id": "10|99", "priority": 8 },
+      { "id": "18|29", "priority": 7 }
+    ]
+  },
+  {
+    "id": "yaratilis_hayatin_anlami",
+    "label": "Yaratılış ve hayatın anlamı",
+    "phrases": [
+      "neden yaratildik",
+      "hayatin anlami",
+      "varolus amaci",
+      "insanin yaratilisi",
+      "en guzel sekilde"
+    ],
+    "keywords": ["yaratılış", "yarat", "anlam", "amaç", "gaye", "varoluş", "hayat", "insan"],
+    "verses": [
+      { "id": "51|56", "priority": 10 },
+      { "id": "67|2", "priority": 9 },
+      { "id": "95|4", "priority": 8 }
+    ]
+  },
+  {
+    "id": "tevhid_allah_inanci",
+    "label": "Tevhid ve Allah'ın birliği",
+    "phrases": [
+      "allah bir tektir",
+      "tevhid",
+      "allah kimdir",
+      "allahin sifatleri",
+      "ayetel kursi"
+    ],
+    "keywords": ["tevhid", "birlik", "tek", "ilâh", "ilah", "tanrı", "şirk", "ortak", "kürsi"],
+    "verses": [
+      { "id": "112|1", "priority": 10 },
+      { "id": "2|255", "priority": 10 }
+    ]
+  },
+  {
+    "id": "degisim_azim_motivasyon",
+    "label": "Değişim, azim, gayret ve motivasyon",
+    "phrases": [
+      "kendimi degistirmek",
+      "yeni bir baslangic",
+      "motivasyon",
+      "vazgecmek uzereyim",
+      "pes etmek",
+      "guzel hayat"
+    ],
+    "keywords": ["değiş", "değiştir", "değişim", "azim", "gayret", "motivasyon", "vazgeç", "pes", "başlangıç", "başla", "üret"],
+    "verses": [
+      { "id": "13|11", "priority": 10 },
+      { "id": "94|7", "priority": 9 },
+      { "id": "94|8", "priority": 7 },
+      { "id": "29|69", "priority": 8 },
+      { "id": "16|97", "priority": 7 },
+      { "id": "53|39", "priority": 7 }
+    ]
+  },
+  {
+    "id": "vesvese_seytan_nefis",
+    "label": "Vesvese, şeytan ve nefisle mücadele",
+    "phrases": [
+      "vesvese geliyor",
+      "kotu dusunceler",
+      "icimde kotu sesler",
+      "seytandan siginmak",
+      "nefsime uyuyorum"
+    ],
+    "keywords": ["vesvese", "şeytan", "nefis", "nefs", "sinsi", "dürtü", "sığın", "kötü", "düşünce"],
+    "verses": [
+      { "id": "114|1", "priority": 10 },
+      { "id": "50|16", "priority": 6 }
+    ]
+  },
+  {
+    "id": "zaman_omur_husran",
+    "label": "Zaman, ömür ve hüsran",
+    "phrases": [
+      "zamani bosa harcamak",
+      "zamani bosa harciyorum",
+      "omur",
+      "vakit",
+      "husrandayim",
+      "asr suresi"
+    ],
+    "keywords": ["zaman", "vakit", "ömür", "hüsran", "boşa"],
+    "verses": [
+      { "id": "103|3", "priority": 10 },
+      { "id": "103|2", "priority": 9 }
+    ]
+  },
+  {
+    "id": "acelecilik",
+    "label": "Acelecilik ve sabırsızlık",
+    "phrases": [
+      "cok aceleciyim",
+      "acele etmek",
+      "sabirsizim"
+    ],
+    "keywords": ["acele", "aceleci", "sabırsız"],
+    "verses": [
+      { "id": "21|37", "priority": 10 }
+    ]
+  },
+  {
+    "id": "iyi_is_ahhlak_adalet",
+    "label": "Güzel ahlak, iyilik ve sorumluluk",
+    "phrases": [
+      "guzel ahlak",
+      "iyi insan olmak",
+      "iyi amel",
+      "salih amel",
+      "sorumluluk"
+    ],
+    "keywords": ["ahlak", "iyilik", "yararlı", "salih", "amel", "sorumluluk", "erdem", "düzgün"],
+    "verses": [
+      { "id": "16|90", "priority": 10 },
+      { "id": "16|97", "priority": 9 },
+      { "id": "16|128", "priority": 8 },
+      { "id": "99|7", "priority": 7 },
+      { "id": "41|46", "priority": 6 }
+    ]
+  },
+  {
+    "id": "zina_iffet_edep",
+    "label": "İffet, edep ve hayasızlıktan kaçınma",
+    "phrases": [
+      "zinadan kacinmak",
+      "iffet",
+      "edep",
+      "haram iliski"
+    ],
+    "keywords": ["zina", "iffet", "edep", "haya", "hayasız", "namus", "fuhuş", "haram"],
+    "verses": [
+      { "id": "17|32", "priority": 10 },
+      { "id": "29|45", "priority": 5 },
+      { "id": "16|90", "priority": 5 }
+    ]
+  }
+]
