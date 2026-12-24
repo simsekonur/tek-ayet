@@ -1,0 +1,1 @@
+"""TekAyet retrieval evaluation harness."""

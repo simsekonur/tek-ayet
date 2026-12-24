@@ -163,3 +163,15 @@ Thumbs.db
 # Editor directories
 .vscode/
 .idea/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local model and embedding caches
+data/.cache/
+.fastembed/

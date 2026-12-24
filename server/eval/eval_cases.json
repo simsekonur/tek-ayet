@@ -1,0 +1,233 @@
+[
+  {
+    "id": "ref_mumtehine_11",
+    "category": "reference",
+    "query": "Mümtehine suresi 11. ayet",
+    "expected_ids": ["60|11"],
+    "must_abstain": false
+  },
+  {
+    "id": "ref_numeric_25_63",
+    "category": "reference",
+    "query": "25:63",
+    "expected_ids": ["25|63"],
+    "must_abstain": false
+  },
+  {
+    "id": "ref_ayetel_kursi",
+    "category": "reference",
+    "query": "Ayetel Kürsi",
+    "expected_ids": ["2|255"],
+    "must_abstain": false
+  },
+  {
+    "id": "ref_fatiha",
+    "category": "reference",
+    "query": "Fatiha",
+    "expected_ids": ["1|1"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_humble_walk",
+    "category": "unseen_paraphrase",
+    "query": "Yeryüzünde alçakgönüllülükle yürüyen ve bilgisizlere yumuşak söz söyleyen kullar",
+    "expected_ids": ["25|63"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_hardship_ease",
+    "category": "unseen_paraphrase",
+    "query": "Çektiğim sıkıntının ardından bana kolaylık geleceğine dair bir ayet",
+    "expected_ids": ["94|5", "94|6", "65|7"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_no_burden",
+    "category": "unseen_paraphrase",
+    "query": "Allah hiç kimseye taşıyabileceğinden fazla yük yüklemez",
+    "expected_ids": ["2|286", "6|152", "7|42", "23|62", "65|7"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_parents_kindness",
+    "category": "unseen_paraphrase",
+    "query": "Anneme ve babama öf bile dememem gerektiğini öğütleyen ayet",
+    "expected_ids": ["17|23", "31|14", "46|15"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_patience_prayer",
+    "category": "unseen_paraphrase",
+    "query": "Zor zamanlarda sabrederek ve namaz kılarak Allah'tan yardım istemek",
+    "expected_ids": ["2|45", "2|153"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_hearts_peace",
+    "category": "unseen_paraphrase",
+    "query": "Kalpler ancak Allah'ı anmakla huzur bulur",
+    "expected_ids": ["13|28"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_backbiting",
+    "category": "unseen_paraphrase",
+    "query": "Başkalarının arkasından konuşmak ve onları çekiştirmek",
+    "expected_ids": ["49|12", "104|1"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_despair_mercy",
+    "category": "unseen_paraphrase",
+    "query": "Günahları çok olanların Allah'ın rahmetinden ümit kesmemesi",
+    "expected_ids": ["39|53", "12|87"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_justice_scales",
+    "category": "unseen_paraphrase",
+    "query": "Kıyamet gününde kurulacak adalet terazileri ve haksızlık edilmemesi",
+    "expected_ids": ["21|47", "7|8", "7|9", "23|102"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_trust_allah",
+    "category": "unseen_paraphrase",
+    "query": "Kim Allah'a dayanıp güvenirse O ona yeter",
+    "expected_ids": ["65|3", "3|159", "33|3"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_orphans_wealth",
+    "category": "unseen_paraphrase",
+    "query": "Yetimlerin malına haksız yere el uzatanlar hakkında uyarı",
+    "expected_ids": ["4|10", "4|2", "6|152", "17|34", "93|9"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_brotherhood",
+    "category": "unseen_paraphrase",
+    "query": "Müminler ancak kardeştir aralarını düzeltin",
+    "expected_ids": ["49|10"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_gratitude_increase",
+    "category": "unseen_paraphrase",
+    "query": "Şükrederseniz nimetimi elbette artırırım",
+    "expected_ids": ["14|7"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_no_compulsion",
+    "category": "unseen_paraphrase",
+    "query": "Dinde zorlama yoktur doğruluk eğrilikten ayrılmıştır",
+    "expected_ids": ["2|256"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_arrogance_walk",
+    "category": "unseen_paraphrase",
+    "query": "İnsanlardan yüzünü çevirip böbürlenerek yürüme",
+    "expected_ids": ["31|18", "17|37"],
+    "must_abstain": false
+  },
+  {
+    "id": "unseen_closer_jugular",
+    "category": "unseen_paraphrase",
+    "query": "İnsana şah damarından daha yakın olmak",
+    "expected_ids": ["50|16"],
+    "must_abstain": false
+  },
+  {
+    "id": "conv_nasilsin",
+    "category": "conversational",
+    "query": "Nasılsın?",
+    "expected_ids": ["35|34"],
+    "must_abstain": false
+  },
+  {
+    "id": "user_rahman_kullari",
+    "category": "unseen_paraphrase",
+    "query": "Rahman'ın sadık kulları kimlerdir?",
+    "expected_ids": ["25|63"],
+    "must_abstain": false
+  },
+  {
+    "id": "user_nasil_sabrederim",
+    "category": "unseen_paraphrase",
+    "query": "Nasıl sabrederim?",
+    "expected_ids": ["2|153", "2|45", "16|127", "3|200"],
+    "must_abstain": false
+  },
+  {
+    "id": "user_nasil_sukrederim",
+    "category": "unseen_paraphrase",
+    "query": "Nasıl şükrederim?",
+    "expected_ids": ["14|7", "2|152", "31|12", "4|147"],
+    "must_abstain": false
+  },
+  {
+    "id": "user_huzuru_nasil_bulurum",
+    "category": "unseen_paraphrase",
+    "query": "Huzuru nasıl bulurum?",
+    "expected_ids": ["13|28"],
+    "must_abstain": false
+  },
+  {
+    "id": "user_namazda_devamlilik",
+    "category": "unseen_paraphrase",
+    "query": "Namazda devamlılık nasıl sağlanır?",
+    "expected_ids": ["2|238", "20|132"],
+    "must_abstain": false
+  },
+  {
+    "id": "user_rizik_endisesi",
+    "category": "unseen_paraphrase",
+    "query": "Rızık konusunda endişelerim var",
+    "expected_ids": ["29|60", "11|6", "17|30", "65|3"],
+    "must_abstain": false
+  },
+  {
+    "id": "abstain_weather",
+    "category": "out_of_domain",
+    "query": "Yarın İstanbul'da hava durumu nasıl olacak?",
+    "expected_ids": [],
+    "must_abstain": true
+  },
+  {
+    "id": "abstain_python",
+    "category": "out_of_domain",
+    "query": "Python'da bir listeyi nasıl ters çevirebilirim?",
+    "expected_ids": [],
+    "must_abstain": true
+  },
+  {
+    "id": "abstain_football",
+    "category": "out_of_domain",
+    "query": "Galatasaray Fenerbahçe derbisi kaç kaç bitti?",
+    "expected_ids": [],
+    "must_abstain": true
+  },
+  {
+    "id": "abstain_recipe",
+    "category": "out_of_domain",
+    "query": "Fırında patatesli tavuk tarifi verir misin?",
+    "expected_ids": [],
+    "must_abstain": true
+  },
+  {
+    "id": "abstain_stocks",
+    "category": "out_of_domain",
+    "query": "Bitcoin fiyatı yarın yükselir mi?",
+    "expected_ids": [],
+    "must_abstain": true
+  },
+  {
+    "id": "abstain_git",
+    "category": "out_of_domain",
+    "query": "Git rebase conflict nasıl çözülür?",
+    "expected_ids": [],
+    "must_abstain": true
+  }
+]

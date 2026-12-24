@@ -1,56 +1,20 @@
 # TekAyet — Frontend (`client`)
 
-TekAyet'in React + Vite + Tailwind CSS tabanlı web arayüzü. Kullanıcının sorusuna arka plandaki yerel arama motoru üzerinden Kur'an Türkçe mealinden (Diyanet) **yalnızca tek bir ayet** ile yanıt gösterir.
+React 18 + TypeScript + Vite + Tailwind CSS chat interface for TekAyet's no-LLM Python backend.
 
-## Gereksinimler
+## Highlights
 
-- Node.js 18+
-- npm
-- Çalışır durumda backend servisi (`http://localhost:3001`)
+- Strict TypeScript types (`src/types.ts`) mirroring FastAPI Pydantic schemas (`server/app/schemas.py`).
+- **Single reference display:** `answer` renders only the verse translation; the reference and match percentage (`Eşleşme: %XX`) render exclusively inside `SourceCitation.tsx`.
+- **Honest abstention UI:** Clearly highlights when no reliable match is found (`Eşleşme bulunamadı`).
+- Accessible semantics (`<header>`, `<main>`, `<footer>`, `<search>`, labeled `<textarea>`, `aria-live="polite"` status announcements, IME-safe `Enter` submission, visible `:focus-visible` outlines).
+- Header badge shows the live retrieval mode from `/api/health`.
 
-## Kurulum
+## Commands
 
 ```bash
-cd client
 npm install
+npm run dev        # http://localhost:5173 (proxies /api -> http://localhost:3001)
+npm run typecheck  # tsc --noEmit
+npm run build      # typecheck + Vite production bundle
 ```
-
-## Çalıştırma
-
-### Geliştirme Sunucusu
-
-```bash
-cd client
-npm run dev
-```
-
-Uygulama varsayılan olarak **`http://localhost:5173`** adresinde açılır. `/api` istekleri [vite.config.js](./vite.config.js) üzerinden otomatik olarak `http://localhost:3001` adresindeki backend servisine yönlendirilir.
-
-### Production Build & Önizleme
-
-```bash
-cd client
-npm run build
-npm run preview
-```
-
-## Proje Yapısı
-
-```text
-client/
-├── index.html                  # Uygulama başlığı ve temel stiller
-├── vite.config.js              # Port (5173) ve /api proxy ayarları
-└── src/
-    ├── App.jsx                 # Ana sohbet ekranı ve mesaj gönderme akışı
-    ├── components/
-    │   ├── ChatBox.jsx         # Kullanıcı / TekAyet mesaj balonları
-    │   └── SourceCitation.jsx  # Tek ayet referansı ve eşleşme yüzdesi kartı
-    └── services/
-        └── api.js              # Backend API istemcisi (/api/chat, /api/health)
-```
-
-## Kullanılan Endpoint'ler
-
-- `POST /api/chat` — `{ "message": "<soru>" }` gönderir, tek ayet metni + referans (`sources` içinde 1 kayıt) alır.
-- `GET /api/health` — Backend servis durumunu kontrol eder.
-
