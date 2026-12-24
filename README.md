@@ -1,5 +1,7 @@
 # TekAyet
 
+![TekAyet uygulaması ekran görüntüsü](docs/assets/tek-ayet-screenshot.png)
+
 A **no-LLM**, single-verse Turkish Quran (Diyanet) retrieval application built with:
 
 - **Backend (`server/`):** Python 3.12 + FastAPI + Pydantic + hybrid retrieval (**Turkish-stemmed BM25** + **character n-gram TF-IDF** + **local ONNX multilingual dense embeddings** via `fastembed`)
