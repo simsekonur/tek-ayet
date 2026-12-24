@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+echo "[pre-commit] Checking staged files for secrets..."
+if git diff --cached --name-only | grep -qE '(^|/)\.env($|\.)' && ! git diff --cached --name-only | grep -qE '\.env\.example$'; then
+  echo "ERROR: Refusing to commit .env file."
+  exit 1
+fi
+
+echo "[pre-commit] Running Python checks (ruff + pytest + eval smoke)..."
+if [ -x "server/.venv/bin/ruff" ]; then
+  (cd server && .venv/bin/ruff check app eval tests)
+  (cd server && .venv/bin/pytest -q)
+  (cd server && .venv/bin/python -m eval.evaluate --embeddings-mode off --min-hit1 0.35 --min-ood-abstain 0.80 > /dev/null)
+fi
+
+echo "[pre-commit] Running TypeScript typecheck..."
+if [ -d "client/node_modules" ]; then
+  (cd client && npm run typecheck)
+fi
+
+echo "[pre-commit] All checks passed."
