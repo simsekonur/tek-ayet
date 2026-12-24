@@ -49,7 +49,7 @@ function App() {
   const [statusMessage, setStatusMessage] = useState('')
   const [health, setHealth] = useState<HealthResponse | null>(null)
   const [sidebarOpen, setSidebarOpen] = useState(false)
-  const messagesEndRef = useRef<HTMLDivElement | null>(null)
+  const mainRef = useRef<HTMLElement | null>(null)
 
   const activeSession = sessions.find((s) => s.id === activeSessionId) ?? null
   const messages = activeSession?.messages ?? []
@@ -59,7 +59,9 @@ function App() {
   }, [sessions])
 
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' })
+    const el = mainRef.current
+    if (!el) return
+    el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' })
   }, [messages.length, loading])
 
   useEffect(() => {
@@ -191,7 +193,7 @@ function App() {
     : 'Diyanet Meali'
 
   return (
-    <div className="flex h-[100dvh] w-full bg-[#131314] text-[#e3e3e3] overflow-hidden">
+    <div className="fixed inset-0 flex h-[100dvh] w-full bg-[#131314] text-[#e3e3e3] overflow-hidden">
       {/* Mobile backdrop */}
       {sidebarOpen && (
         <button
@@ -295,7 +297,7 @@ function App() {
       </aside>
 
       {/* Main Column */}
-      <div className="flex-1 flex flex-col min-w-0 h-[100dvh]">
+      <div className="flex-1 flex flex-col min-w-0 min-h-0 h-full overflow-hidden">
         {/* Compact Gemini-style top bar */}
         <header className="flex items-center gap-2 px-3 sm:px-5 h-14 flex-shrink-0 bg-[#131314]/90 backdrop-blur border-b border-[#2f3134]/40">
           <button
@@ -330,8 +332,15 @@ function App() {
         </header>
 
         {/* Scrollable Chat Thread */}
-        <main className="flex-1 overflow-y-auto custom-scroll px-4 sm:px-6">
-          <div className="max-w-3xl mx-auto py-6 sm:py-8 space-y-7 sm:space-y-8 min-h-full flex flex-col">
+        <main
+          ref={mainRef}
+          className="flex-1 min-h-0 overflow-y-auto overscroll-contain custom-scroll px-4 sm:px-6"
+        >
+          <div
+            className={`max-w-3xl mx-auto py-6 sm:py-8 space-y-7 sm:space-y-8 ${
+              messages.length === 0 ? 'min-h-full flex flex-col justify-center' : 'pb-6'
+            }`}
+          >
             {messages.length === 0 ? (
               <section className="flex-1 flex flex-col justify-center py-6 sm:py-12">
                 <div className="space-y-4">
@@ -399,7 +408,6 @@ function App() {
                 )}
               </>
             )}
-            <div ref={messagesEndRef} />
           </div>
           <div role="status" aria-live="polite" className="sr-only">
             {statusMessage}
