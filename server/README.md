@@ -36,17 +36,24 @@ See `.env.example` (never commit secrets — keep `GEMINI_API_KEY` only in gitig
 
 ## Commands
 
+Use the [Makefile](./Makefile) shortcuts from `server/`:
+
+```bash
+make dev        # Run API server (Gemini agent + embeddings + reranker)
+make dev-lite   # Run API server in low-RAM mode (EMBEDDINGS_MODE=off, RERANKER_ENABLED=false)
+make mcp        # Run MCP stdio server
+make lint       # Run ruff check on app, eval, and tests
+make test       # Run pytest -q
+make eval       # Run retrieval eval gate (lexical CI mode)
+```
+
+Or run the underlying commands directly:
+
 ```bash
 # Run API server
-.venv/bin/uvicorn app.main:app --reload --port 3001
+.venv/bin/uvicorn app.main:app --reload --host 127.0.0.1 --port 3001
 
-# Run MCP stdio server
-.venv/bin/python -m app.mcp_server
-
-# Lint, test, and evaluate
-.venv/bin/ruff check app eval tests
-.venv/bin/pytest -q
-.venv/bin/python -m eval.evaluate --embeddings-mode off --min-hit1 0.35 --min-ood-abstain 0.80
+# Run full semantic retrieval evaluation
 .venv/bin/python -m eval.evaluate --embeddings-mode required
 
 # Optional: refresh Diyanet verses from api.alquran.cloud
