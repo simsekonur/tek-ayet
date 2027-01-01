@@ -10,6 +10,8 @@ from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.agent import GeminiVerseAgent
 from app.cache import QueryCache
@@ -254,6 +256,26 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             language_code=payload.language_code,
         )
         return WhatsAppPreviewResponse(**preview)
+
+    # Optional single-service production hosting: serve built React SPA if present.
+    client_dist = (Path(__file__).resolve().parents[2] / "client" / "dist").resolve()
+    if client_dist.is_dir():
+        assets_dir = client_dist / "assets"
+        if assets_dir.is_dir():
+            app.mount("/assets", StaticFiles(directory=str(assets_dir)), name="assets")
+
+        index_file = client_dist / "index.html"
+
+        @app.get("/{full_path:path}", include_in_schema=False)
+        def serve_spa(full_path: str):
+            if full_path.startswith("api/"):
+                raise HTTPException(status_code=404, detail="Not found.")
+            candidate = (client_dist / full_path).resolve()
+            if full_path and candidate.is_relative_to(client_dist) and candidate.is_file():
+                return FileResponse(str(candidate))
+            if index_file.is_file():
+                return FileResponse(str(index_file))
+            raise HTTPException(status_code=404, detail="Frontend build not found.")
 
     return app
 
