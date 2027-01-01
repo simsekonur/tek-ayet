@@ -1,5 +1,6 @@
 export type RetrievalMethod =
   | 'gemini_agent'
+  | 'seed_cache'
   | 'hybrid_semantic'
   | 'lexical_bm25'
   | 'abstain'
@@ -27,6 +28,7 @@ export interface ChatResponse {
   latency_ms: number
   request_id?: string | null
   tool_calls?: string[]
+  cache_hit?: boolean
 }
 
 export interface HealthResponse {

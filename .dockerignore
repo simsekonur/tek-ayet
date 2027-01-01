@@ -1,0 +1,16 @@
+.git
+.github
+.agents
+docs
+client/node_modules
+client/dist
+server/.venv
+server/.env
+server/.pytest_cache
+server/.ruff_cache
+server/tests
+server/eval
+data/.cache
+**/__pycache__
+**/*.py[cod]
+.DS_Store
