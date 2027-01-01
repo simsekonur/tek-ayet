@@ -6,6 +6,7 @@ from pydantic import BaseModel, Field
 
 RetrievalMethod = Literal[
     "gemini_agent",
+    "seed_cache",
     "hybrid_semantic",
     "lexical_bm25",
     "abstain",
@@ -45,6 +46,7 @@ class ChatResponse(BaseModel):
     latency_ms: float = 0.0
     request_id: str | None = None
     tool_calls: list[str] = Field(default_factory=list)
+    cache_hit: bool = False
 
 
 class VerseResponse(BaseModel):
@@ -77,7 +79,9 @@ class MetricsResponse(BaseModel):
     total_requests: int
     total_errors: int
     total_abstentions: int
+    total_cache_hits: int = 0
     abstention_rate: float
+    cache_hit_rate: float = 0.0
     latency_p50_ms: float
     latency_p95_ms: float
     method_counts: dict[str, int]

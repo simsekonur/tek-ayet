@@ -44,13 +44,14 @@ _SUFFIXES: tuple[str, ...] = (
     "larından", "lerinden", "larını", "lerini", "larına", "lerine",
     "larında", "lerinde", "larının", "lerinin", "lardır", "lerdir",
     "acak", "ecek", "ıyor", "iyor", "uyor", "üyor",
+    "ırım", "irim", "urum", "ürüm", "arım", "erim",
     "ması", "mesi", "madan", "meden", "maya", "meye",
     "ları", "leri", "lara", "lere", "ların", "lerin", "lardan", "lerden",
     "lar", "ler", "dan", "den", "tan", "ten", "nda", "nde",
     "lık", "lik", "luk", "lük", "mış", "miş", "muş", "müş",
     "sız", "siz", "suz", "süz", "dır", "dir", "dur", "dür",
     "ım", "im", "um", "üm", "ın", "in", "un", "ün",
-    "sı", "si", "su", "sü", "ya", "ye", "da", "de", "ta", "te",
+    "sı", "si", "su", "sü", "la", "le", "ya", "ye", "da", "de", "ta", "te",
     "ı", "i", "u", "ü", "a", "e",
 )
 
@@ -92,6 +93,9 @@ def stem_tr(word: str) -> str:
     return w
 
 
+_FOLDED_STOP_WORDS: frozenset[str] = frozenset(fold_ascii(w) for w in STOP_WORDS)
+
+
 def tokenize(text: str) -> list[str]:
     norm = normalize_tr(text)
     if not norm:
@@ -99,5 +103,5 @@ def tokenize(text: str) -> list[str]:
     return [
         w
         for w in norm.split(" ")
-        if len(w) >= 2 and w not in STOP_WORDS and fold_ascii(w) not in STOP_WORDS
+        if len(w) >= 2 and w not in STOP_WORDS and fold_ascii(w) not in _FOLDED_STOP_WORDS
     ]

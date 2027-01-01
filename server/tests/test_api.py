@@ -9,12 +9,14 @@ from app.retrieval.engine import ABSTAIN_TEXT
 
 
 @pytest.fixture(scope="module")
-def client():
+def client(tmp_path_factory):
+    cache_path = tmp_path_factory.mktemp("cache") / "query_cache.sqlite3"
     cfg = replace(
         Settings.from_env(),
         embeddings_mode="off",
         reranker_enabled=False,
         agent_enabled=False,
+        cache_db_path=cache_path,
     )
     app = create_app(cfg)
     with TestClient(app) as c:

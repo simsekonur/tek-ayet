@@ -9,6 +9,7 @@ SERVER_DIR = Path(__file__).resolve().parents[1]
 DATA_DIR = REPO_ROOT / "data"
 VERSES_PATH = DATA_DIR / "verses.json"
 EMBEDDINGS_CACHE_DIR = DATA_DIR / ".cache"
+CACHE_DB_PATH = EMBEDDINGS_CACHE_DIR / "query_cache.sqlite3"
 
 DEFAULT_EMBEDDING_MODEL = "intfloat/multilingual-e5-large"
 DEFAULT_RERANKER_MODEL = "BAAI/bge-reranker-v2-m3-int8"
@@ -42,6 +43,9 @@ class Settings:
     gemini_api_key: str
     gemini_model: str
     agent_enabled: bool
+    cache_enabled: bool
+    cache_ttl_seconds: int
+    cache_db_path: Path
     cors_origins: tuple[str, ...]
     verses_path: Path
     cache_dir: Path
@@ -72,6 +76,9 @@ class Settings:
             else agent_raw in {"1", "true", "yes", "on"}
         )
 
+        cache_raw = os.getenv("CACHE_ENABLED", "true").strip().lower()
+        cache_enabled = cache_raw not in {"0", "false", "no", "off"}
+
         return cls(
             port=int(os.getenv("PORT", "3001")),
             embeddings_mode=raw_mode,
@@ -83,6 +90,9 @@ class Settings:
             gemini_api_key=gemini_api_key,
             gemini_model=os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip(),
             agent_enabled=agent_enabled,
+            cache_enabled=cache_enabled,
+            cache_ttl_seconds=int(os.getenv("CACHE_TTL_SECONDS", str(86_400 * 30))),
+            cache_db_path=Path(os.getenv("CACHE_DB_PATH", str(CACHE_DB_PATH))),
             cors_origins=origins,
             verses_path=Path(os.getenv("VERSES_PATH", str(VERSES_PATH))),
             cache_dir=Path(os.getenv("EMBEDDINGS_CACHE_DIR", str(EMBEDDINGS_CACHE_DIR))),

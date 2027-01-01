@@ -95,6 +95,13 @@ TOOL_DECLARATIONS: list[dict[str, Any]] = [
                 "surah_no": {"type": "INTEGER", "description": "Surah number (1-114)."},
                 "ayah_no": {"type": "INTEGER", "description": "Ayah number within the surah."},
                 "reason": {"type": "STRING", "description": "Brief Turkish/English rationale."},
+                "keywords": {
+                    "type": "STRING",
+                    "description": (
+                        "1-3 lowercase Turkish core concept root keywords summarizing "
+                        "the user's question (used for concept-level response caching)."
+                    ),
+                },
             },
             "required": ["surah_no", "ayah_no", "reason"],
         },
@@ -109,6 +116,10 @@ TOOL_DECLARATIONS: list[dict[str, Any]] = [
             "type": "OBJECT",
             "properties": {
                 "reason": {"type": "STRING", "description": "Brief rationale for abstaining."},
+                "keywords": {
+                    "type": "STRING",
+                    "description": "1-3 lowercase Turkish core keywords of the out-of-domain query.",
+                },
             },
             "required": ["reason"],
         },
@@ -120,6 +131,7 @@ TOOL_DECLARATIONS: list[dict[str, Any]] = [
 class AgentOutcome:
     result: RetrievalResult
     tool_calls: list[str] = field(default_factory=list)
+    keywords: str = ""
 
 
 class GeminiVerseAgent:
@@ -241,7 +253,7 @@ class GeminiVerseAgent:
 
         return {"error": f"Unknown tool: {name}"}, None
 
-    def run(self, question: str, max_turns: int = 5) -> AgentOutcome | None:
+    def run(self, question: str, max_turns: int = 2) -> AgentOutcome | None:
         """Run the grounded tool-calling loop. Returns None if unavailable/failed."""
         if not self.enabled:
             return None
@@ -279,6 +291,7 @@ class GeminiVerseAgent:
             contents.append({"role": "model", "parts": parts})
             response_parts: list[dict[str, Any]] = []
             final_result: RetrievalResult | None = None
+            final_keywords = ""
 
             for fc in fn_calls:
                 t_name = str(fc.get("name", ""))
@@ -290,6 +303,7 @@ class GeminiVerseAgent:
                 )
                 if maybe_final is not None:
                     final_result = maybe_final
+                    final_keywords = str(t_args.get("keywords", "")).strip()
 
             elapsed_ms = round((time.perf_counter() - start) * 1000.0, 2)
             logger.info(
@@ -304,7 +318,11 @@ class GeminiVerseAgent:
             )
 
             if final_result is not None:
-                return AgentOutcome(result=final_result, tool_calls=tool_calls)
+                return AgentOutcome(
+                    result=final_result,
+                    tool_calls=tool_calls,
+                    keywords=final_keywords,
+                )
 
             contents.append({"role": "user", "parts": response_parts})
 

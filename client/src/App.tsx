@@ -13,10 +13,10 @@ interface ConversationSession {
 const STORAGE_KEY = 'tek_ayet_sessions_v1'
 
 const STARTER_PROMPTS: string[] = [
-  'Nasıl sabrederim?',
-  'Huzuru nasıl bulurum?',
-  'Rızık konusunda endişelerim var',
-  'Nasılsın?'
+  'Çok korkuyorum, ne yapayım?',
+  'İçim hiç rahat değil, sürekli bir huzursuzluk var.',
+  'Dua etsem duyulur mu?',
+  'Emek vermeden başarılı olmak mümkün mü?'
 ]
 
 function createId(): string {
